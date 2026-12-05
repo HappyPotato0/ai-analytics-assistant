@@ -29,7 +29,7 @@
 
 1. Клонувати репозиторій
 ```
-git clone https://github.com/ЛОГІН/ai-analytics-assistant.git
+git clone https://github.com/HappyPotato0/ai-analytics-assistant.git
 cd ai-analytics-assistant
 ```
 2. Встановити бібліотеки
